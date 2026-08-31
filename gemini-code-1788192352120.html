@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1e1b4b, #312e81);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 40px 20px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 { color: #f43f5e; font-size: 2.5rem; margin-bottom: 10px; }
+        p { font-size: 1.1rem; color: #e2e8f0; line-height: 1.6; }
+        .btn {
+            background: #f43f5e;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(244, 63, 94, 0.4);
+        }
+        .btn:hover {
+            background: #e11d48;
+            transform: scale(1.05);
+        }
+        #surprise-text {
+            margin-top: 20px;
+            font-size: 1.2rem;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>🎉 Happy Birthday, Bro! 🎂</h1>
+        <p>আজকে তোর দিন! দুনিয়ার সব প্যারা ভুলে আজ শুধু চিল করবি। তোর মতো বন্ধু পাওয়া ভাগ্যের ব্যাপার!</p>
+        
+        <button class="btn" onclick="revealSurprise()">🎁 সারপ্রাইজ দেখতে চাপ দাও</button>
+        
+        <div id="surprise-text"></div>
+    </div>
+
+    <script>
+        function revealSurprise() {
+            const messages = [
+                "🍰 দোস্ত, কেক কাটা ছাড়া কিন্তু পারপাস সলভ হবে না!",
+                "🔥 কালকে কিন্তু শিওর ট্রিট দিতে হবে, কোনো বাহানা চলবে না!",
+                "😎 তুই বস মানুষ, তোর জন্মদিনের জোস সেলিব্রেশন হোক!"
+            ];
+            const randomMsg = messages[Math.floor(Math.random() * messages.length)];
+            document.getElementById("surprise-text").innerHTML = randomMsg;
+        }
+    </script>
+
+</body>
+</html>
